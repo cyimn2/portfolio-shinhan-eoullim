@@ -75,6 +75,15 @@ figure { margin: 0; }
     71.991px 62.11px 95.988px 0 rgba(0,0,0,.09),
     18.351px 15.527px 52.229px 0 rgba(0,0,0,.1);
 }
+/* 오른쪽 열(우측 여백 37px): Figma 그림자는 우하단으로 450px까지 번져 1920 창 끝에서 잘리므로,
+   같은 톤을 아래쪽으로 모으고 오른쪽 번짐을 여백 안에서 사라지게 줄인 버전 */
+.shot-r {
+  box-shadow:
+    0 120px 110px -70px rgba(0,0,0,.16),
+    0 60px 70px -36px rgba(0,0,0,.12),
+    6px 18px 34px -12px rgba(0,0,0,.10),
+    0 4px 12px 0 rgba(0,0,0,.05);
+}
 .shot img { width: 905px; height: auto; }
 .shot-main        { left: 508px; top: 1301px; }
 .shot-ceo-list    { left: 36px;  top: 2087px; }
