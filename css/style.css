@@ -37,8 +37,8 @@ figure { margin: 0; }
   content: ""; position: absolute; top: 0; width: 3000px; height: 995px;
   background-repeat: repeat-x; background-size: 1px 995px;
 }
-.page::before { left: -3000px; background-image: url("../assets/hero-edge-l.png"); }
-.page::after  { left: 1920px;  background-image: url("../assets/hero-edge-r.png"); }
+.page::before { left: -3000px; background-image: url("../assets/hero-edge-l.png?v=2"); }
+.page::after  { left: 1920px;  background-image: url("../assets/hero-edge-r.png?v=2"); }
 
 /* ---------- HERO ---------- */
 .hero-bg { left: 0; top: 0; width: 1920px; height: 995px; overflow: hidden; background: #1e1e1e; }
